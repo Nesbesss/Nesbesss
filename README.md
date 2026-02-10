@@ -100,7 +100,7 @@ const currentlyWorkingOn = {
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=nesbesss&color=blueviolet&style=for-the-badge)
 
 **"Started coding at 14, the sky's the limit! 🚀"**
 
